@@ -1,0 +1,26 @@
+class GymMember:
+    def __init__(self, name, fees_paid):
+        self.name = name
+        self.fees_paid = fees_paid
+
+    def pay_fees(self):
+        self.fees_paid = True
+        print("Fees paid successfully")
+
+    def check_eligibility(self):
+        print(f"Name: {self.name}")
+        print(f"Fees Paid: {self.fees_paid}")
+
+        if self.fees_paid:
+            print("Welcome to the Gym")
+        else:
+            print("Not Eligible")
+
+
+member1 = GymMember("Sawan", False)
+
+member1.check_eligibility()
+
+member1.pay_fees()
+
+member1.check_eligibility()
